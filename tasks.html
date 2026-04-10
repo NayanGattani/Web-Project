@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Tasks</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+function greet() {
+  let name = document.getElementById("name").value;
+  document.getElementById("output").innerHTML = "Hello " + name;
+}
+
+function increaseUsers() {
+  let val = document.getElementById("users");
+  val.innerHTML = parseInt(val.innerHTML) + 1;
+}
+
+function increaseSales() {
+  let val = document.getElementById("sales");
+  val.innerHTML = parseInt(val.innerHTML) + 1;
+}
+
+function increaseReports() {
+  let val = document.getElementById("reports");
+  val.innerHTML = parseInt(val.innerHTML) + 1;
+}
+</script>
+
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+<div class="container">
+<a class="navbar-brand" href="index.html">My Project</a>
+
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#nav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="nav">
+<ul class="navbar-nav">
+<li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+
+<li class="nav-item dropdown">
+<a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Tasks</a>
+<ul class="dropdown-menu">
+<li><a class="dropdown-item" href="tasks.html">All Tasks</a></li>
+</ul>
+</li>
+
+<li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<div class="container main-content">
+
+<h2 class="mt-3">Student Leaderboard</h2>
+<div class="card p-3 mb-3">
+<table class="table table-bordered">
+<tr><th>Rank</th><th>Name</th><th>Marks</th></tr>
+<tr><td>1</td><td>Rahul</td><td>95</td></tr>
+<tr><td>2</td><td>Amit</td><td>90</td></tr>
+<tr><td>3</td><td>Sara</td><td>88</td></tr>
+</table>
+</div>
+
+<h2>Product Catalog</h2>
+<div class="card p-3 mb-3">
+<table class="table table-striped">
+<tr><th>Product</th><th>Price</th></tr>
+<tr><td>Laptop</td><td>50000</td></tr>
+<tr><td>Phone</td><td>20000</td></tr>
+</table>
+</div>
+
+<h2>Gallery</h2>
+<div class="card p-3 mb-3">
+<div class="row">
+<div class="col-md-4"><img src="https://picsum.photos/300" class="img-fluid"></div>
+<div class="col-md-4"><img src="https://picsum.photos/301" class="img-fluid"></div>
+<div class="col-md-4"><img src="https://picsum.photos/302" class="img-fluid"></div>
+</div>
+</div>
+
+<h2>Registration</h2>
+<div class="card p-3 mb-3">
+<input id="name" class="form-control mb-2" placeholder="Enter Name">
+<button onclick="greet()" class="btn btn-primary">Submit</button>
+<p id="output" class="mt-2"></p>
+</div>
+
+<h2>Login</h2>
+<div class="card p-3 mb-3">
+<input type="text" class="form-control mb-2" placeholder="Username">
+<input type="password" class="form-control mb-2" placeholder="Password">
+<button class="btn btn-success">Login</button>
+</div>
+
+<h2>Dashboard</h2>
+<div class="card p-3 mb-3">
+<div class="row text-center">
+
+<div class="col-md-4">
+<div class="dashboard-box bg-users">
+<h4 id="users">120</h4>
+<p>Users</p>
+<button onclick="increaseUsers()" class="btn btn-light btn-sm">Add</button>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="dashboard-box bg-sales">
+<h4 id="sales">75</h4>
+<p>Sales</p>
+<button onclick="increaseSales()" class="btn btn-light btn-sm">Add</button>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="dashboard-box bg-reports">
+<h4 id="reports">30</h4>
+<p>Reports</p>
+<button onclick="increaseReports()" class="btn btn-light btn-sm">Add</button>
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
